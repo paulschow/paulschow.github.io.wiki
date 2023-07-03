@@ -45,7 +45,7 @@
 * [https://www.reddit.com/r/AnalogCommunity/comments/ivqpgl/mini_review_of_the_v201x_hotshoe_light_meter/](https://www.reddit.com/r/AnalogCommunity/comments/ivqpgl/mini_review_of_the_v201x_hotshoe_light_meter/)
 * [https://austerityphoto.co.uk/lockdown-field-testing-the-v-201x-light-meter/](https://austerityphoto.co.uk/lockdown-field-testing-the-v-201x-light-meter/)
 * [https://allmyfriendsarejpegs.com/2020/10/22/v-201x-digital-light-meter-review/](https://allmyfriendsarejpegs.com/2020/10/22/v-201x-digital-light-meter-review/)
-[https://www.youtube.com/watch?v=530G5wHv66U](https://www.youtube.com/watch?v=530G5wHv66U)
+* [https://www.youtube.com/watch?v=530G5wHv66U](https://www.youtube.com/watch?v=530G5wHv66U)
 
 ### LightMate Lite 2 Light Meter
 
@@ -54,3 +54,28 @@
 [https://www.aliexpress.us/item/3256805362262898.html](https://www.aliexpress.us/item/3256805362262898.html)
 * $54
 * OLED
+
+### Reveni Labs Light Meter
+
+![image](https://github.com/paulschow/paulschow.github.io/assets/4976550/93b7eced-3719-4f79-b5f8-d000ec19994c)
+
+[https://www.reveni-labs.com/shop/p/lightmeter](https://www.reveni-labs.com/shop/p/lightmeter)
+
+* $125 CAD
+* OLED
+* ISO range: 1, 3, 6, 12, 25, 50, 80, 100, 125, 160, 200, 250, 320, 400, 800, 1600, 3200, 6400, 12800
+* Aperture range: f0.7 - f1024 in 1 stop increments
+* Shutter speed range: **1 hour** to 1/8000s in 1 stop increments
+
+### Hedeco Lime Two
+
+![image](https://github.com/paulschow/paulschow.github.io/assets/4976550/1af93bf5-69cd-4569-a015-a7b0fa0e7d12)
+
+[https://hedeco.myshopify.com/products/lime-two-black?variant=44007065190667](https://hedeco.myshopify.com/products/lime-two-black?variant=44007065190667)
+
+* $140
+* OLED
+* aperture | f0.7 ... f1024
+* shutter speed | 1/8000s ... **8 hours 20 minutes**
+* ISO | 0.5 ... 12800
+
