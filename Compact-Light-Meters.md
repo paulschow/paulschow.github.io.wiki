@@ -19,8 +19,6 @@
 
 ### L102 Mini Light Meter
 
-
-
 ![2023-07-02 20_15_37-L102 Mini Light Meter Table 2-18EV 5V_0 5A Machine Film Hot Boots Photometry Col](https://github.com/paulschow/paulschow.github.io/assets/4976550/adf5b5aa-5864-4af5-92f6-f99d3e0af104)
 
 [https://www.aliexpress.us/item/3256804653539627.html](https://www.aliexpress.us/item/3256804653539627.html)
@@ -45,7 +43,9 @@
 * OLED
 * [https://www.35mmc.com/05/04/2021/v-201x-light-meter-review-the-budget-option/](https://www.35mmc.com/05/04/2021/v-201x-light-meter-review-the-budget-option/)
 * [https://www.reddit.com/r/AnalogCommunity/comments/ivqpgl/mini_review_of_the_v201x_hotshoe_light_meter/](https://www.reddit.com/r/AnalogCommunity/comments/ivqpgl/mini_review_of_the_v201x_hotshoe_light_meter/)
-
+* [https://austerityphoto.co.uk/lockdown-field-testing-the-v-201x-light-meter/](https://austerityphoto.co.uk/lockdown-field-testing-the-v-201x-light-meter/)
+* [https://allmyfriendsarejpegs.com/2020/10/22/v-201x-digital-light-meter-review/](https://allmyfriendsarejpegs.com/2020/10/22/v-201x-digital-light-meter-review/)
+[https://www.youtube.com/watch?v=530G5wHv66U](https://www.youtube.com/watch?v=530G5wHv66U)
 
 ### LightMate Lite 2 Light Meter
 
